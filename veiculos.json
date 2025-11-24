@@ -1,0 +1,1162 @@
+{
+  "veiculos": [
+    {
+      "tipo": "carro",
+      "nome": "Toyota SW4 SRX  2024",
+      "ano": "2023/2024",
+      "preco": "R$ 384.900,00",
+      "imagens": [
+        "fotos carros/sw4/sw4.png",
+        "fotos carros/sw4/sw4-2.png",
+        "fotos carros/sw4/sw4-3.png",
+        "fotos carros/sw4/sw4-4.png",
+        "fotos carros/sw4/sw4-5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+Toyota+SW4+SRX+2024",
+      "cambio": "Automático",
+      "motor": "2.8 Diesel",
+      "cor": "Branca",
+      "quilometragem": "25.000 km",
+      "bancos": "de Couro",
+      "pneus": "Novos",
+      "manual_proprietario": "Sim",
+      "chave": "Presencial",
+      "volante": "Multifuncional",
+      "revisao_geral": "Sim",
+      "lugares": "7",
+      "extras": ""
+    },
+    
+    {
+  "tipo": "carro",
+  "nome": "FORD PAMPA 1994",
+  "ano": "1994",
+  "preco": "R$ 29.900,00",
+  "imagens": [
+    "fotos carros/pampa/pampa.png",
+    "fotos carros/pampa/pampa-2.png",
+    "fotos carros/pampa/pampa-3.png",
+    "fotos carros/pampa/pampa-4.png",
+    "fotos carros/pampa/pampa-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+FORD+PAMPA+1994",
+  "cambio": "Manual",
+  "motor": "1.6 FLEX",
+  "cor": "Cinza",
+  "quilometragem": "",
+  "bancos": "de Tecido",
+  "pneus": "",
+  "manual_proprietario": "",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Veículo em excelente estado, Mecânica impecável, Pronta para qualquer trabalho"
+},
+{
+  "tipo": "carro",
+  "nome": "CHEVROLET ONIX ACTIV 2017",
+  "ano": "2016/2017",
+  "preco": "R$ 67.900,00",
+  "imagens": [
+    "fotos carros/onix-activ/onix-activ.png",
+    "fotos carros/onix-activ/onix-activ-2.png",
+    "fotos carros/onix-activ/onix-activ-3.png",
+    "fotos carros/onix-activ/onix-activ-4.png",
+    "fotos carros/onix-activ/onix-activ-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+CHEVROLET+ONIX+ACTIV+2017",
+  "cambio": "Manual de 6 marchas",
+  "motor": "1.4 FLEX",
+  "cor": "Prata",
+  "quilometragem": "86.000 km",
+  "bancos": "de Couro",
+  "pneus": "",
+  "manual_proprietario": "Sim",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Completo de tudo, Sem passagem de leilão"
+},
+{
+  "tipo": "carro",
+  "nome": "TOYOTA COROLLA XEI 2013",
+  "ano": "2012/2013",
+  "preco": "R$ 67.999,99",
+  "imagens": [
+    "fotos carros/corola-2013-xei/corola-2013-xei.png",
+    "fotos carros/corola-2013-xei/corola-2013-xei-2.png",
+    "fotos carros/corola-2013-xei/corola-2013-xei-3.png",
+    "fotos carros/corola-2013-xei/corola-2013-xei-4.png",
+    "fotos carros/corola-2013-xei/corola-2013-xei-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+COROLLA+XEI+2013",
+  "cambio": "Automático",
+  "motor": "2.0 FLEX",
+  "cor": "Branca",
+  "quilometragem": "158.000 km",
+  "bancos": "de Couro",
+  "pneus": "",
+  "manual_proprietario": "",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Completo de tudo, Som ambiente"
+},
+{
+  "tipo": "carro",
+  "nome": "VOLKSWAGEN FOX GIV 2011",
+  "ano": "2010/2011",
+  "preco": "R$ 34.900,00",
+  "imagens": [
+    "fotos carros/fox-giv/fox-giv.png",
+    "fotos carros/fox-giv/fox-giv-2.png",
+    "fotos carros/fox-giv/fox-giv-3.png",
+    "fotos carros/fox-giv/fox-giv-4.png",
+    "fotos carros/fox-giv/fox-giv-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+VOLKSWAGEN+FOX+GIV+2011",
+  "cambio": "Manual",
+  "motor": "1.6 FLEX",
+  "cor": "Prata",
+  "quilometragem": "",
+  "bancos": "de Tecido",
+  "pneus": "Novos",
+  "manual_proprietario": "",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Rodas esportivas, Vidros elétricos, Completo de tudo"
+},
+{
+  "tipo": "carro",
+  "nome": "TOYOTA HILUX SRV 4x4 2016",
+  "ano": "2016/2016",
+  "preco": "R$ 170.000,00",
+  "imagens": [
+    "fotos carros/hilux-srv-2016/hilux-srv-2016.png",
+    "fotos carros/hilux-srv-2016/hilux-srv-2016-2.png",
+    "fotos carros/hilux-srv-2016/hilux-srv-2016-3.png",
+    "fotos carros/hilux-srv-2016/hilux-srv-2016-4.png",
+    "fotos carros/hilux-srv-2016/hilux-srv-2016-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+HILUX+SRV+4x4+2016",
+  "cambio": "Automático",
+  "motor": "2.8 DIESEL",
+  "cor": "Branca",
+  "quilometragem": "120.000 km",
+  "bancos": "de Couro",
+  "pneus": "Novos",
+  "manual_proprietario": "",
+  "chave": "Canivete",
+  "volante": "Multifuncional",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": ""
+},
+{
+  "tipo": "carro",
+  "nome": "CHEVROLET PRISMA LTZ 2015",
+  "ano": "2015/2015",
+  "preco": "R$ 64.900,00",
+  "imagens": [
+    "fotos carros/prisma-ltz-2015/prisma-ltz-2015.png",
+    "fotos carros/prisma-ltz-2015/prisma-ltz-2015-2.png",
+    "fotos carros/prisma-ltz-2015/prisma-ltz-2015-3.png",
+    "fotos carros/prisma-ltz-2015/prisma-ltz-2015-4.png",
+    "fotos carros/prisma-ltz-2015/prisma-ltz-2015-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+CHEVROLET+PRISMA+LTZ+2015",
+  "cambio": "Automático",
+  "motor": "1.4 FLEX",
+  "cor": "Branca",
+  "quilometragem": "151.000 km",
+  "bancos": "de Tecido",
+  "pneus": "",
+  "manual_proprietario": "",
+  "chave": "Canivete",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": ""
+},
+{
+  "tipo": "carro",
+  "nome": "TOYOTA COROLLA XEI 2010",
+  "ano": "2010/2010",
+  "preco": "R$ 0,00",
+  "imagens": [
+    "fotos carros/corola-2010-xei/corola-2010-xei.png",
+    "fotos carros/corola-2010-xei/corola-2010-xei-2.png",
+    "fotos carros/corola-2010-xei/corola-2010-xei-3.png",
+    "fotos carros/corola-2010-xei/corola-2010-xei-4.png",
+    "fotos carros/corola-2010-xei/corola-2010-xei-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+COROLLA+XEI+2010",
+  "cambio": "Automático",
+  "motor": "1.8 FLEX",
+  "cor": "Preta",
+  "quilometragem": "195.000 km",
+  "bancos": "de Couro",
+  "pneus": "Novos",
+  "manual_proprietario": "",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Carro de Repasse"
+},
+
+{
+  "tipo": "carro",
+  "nome": "CHEVROLET CELTA SPIRIT 2011",
+  "ano": "2010/2011",
+  "preco": "R$ 29.900,00",
+  "imagens": [
+    "fotos carros/celta-2011-spirit/celta-2011-spirit.png",
+    "fotos carros/celta-2011-spirit/celta-2011-spirit-2.png",
+    "fotos carros/celta-2011-spirit/celta-2011-spirit-3.png",
+    "fotos carros/celta-2011-spirit/celta-2011-spirit-4.png",
+    "fotos carros/celta-2011-spirit/celta-2011-spirit-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+CHEVROLET+CELTA+SPIRIT+2011",
+  "cambio": "Manual",
+  "motor": "1.0 FLEX",
+  "cor": "Preta",
+  "quilometragem": "",
+  "bancos": "de Tecido",
+  "pneus": "Novos",
+  "manual_proprietario": "Sim",
+  "chave": "",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": ""
+},
+{
+  "tipo": "carro",
+  "nome": "CHEVROLET PRISMA LT 2015",
+  "ano": "2015/2015",
+  "preco": "R$ 59.900,00",
+  "imagens": [
+    "fotos carros/prisma-2015-lt/prisma-2015-lt.png",
+    "fotos carros/prisma-2015-lt/prisma-2015-lt-2.png",
+    "fotos carros/prisma-2015-lt/prisma-2015-lt-3.png",
+    "fotos carros/prisma-2015-lt/prisma-2015-lt-4.png",
+    "fotos carros/prisma-2015-lt/prisma-2015-lt-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+CHEVROLET+PRISMA+LT+2015",
+  "cambio": "Automático",
+  "motor": "1.4 FLEX",
+  "cor": "Branca",
+  "quilometragem": "102.000 km",
+  "bancos": "de Tecido",
+  "pneus": "",
+  "manual_proprietario": "",
+  "chave": "Canivete",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": ""
+},
+{
+  "tipo": "carro",
+  "nome": "TOYOTA YARIS SEDAN XL 2021",
+  "ano": "2020/2021",
+  "preco": "R$ 83.000,00",
+  "imagens": [
+    "fotos carros/yaris-xl/yaris-xl.png",
+    "fotos carros/yaris-xl/yaris-xl-2.png",
+    "fotos carros/yaris-xl/yaris-xl-3.png",
+    "fotos carros/yaris-xl/yaris-xl-4.png",
+    "fotos carros/yaris-xl/yaris-xl-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+YARIS+SEDAN+XL+2021",
+  "cambio": "Automático",
+  "motor": "1.5 FLEX",
+  "cor": "Prata",
+  "quilometragem": "86.000 km",
+  "bancos": "de Tecido",
+  "pneus": "",
+  "manual_proprietario": "Sim",
+  "chave": "Reserva",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Completo de tudo, Conforto, economia e tecnologia na medida certa!"
+},
+{
+  "tipo": "carro",
+  "nome": "VOLKSWAGEN GOL GVI G4 2014",
+  "ano": "2013/2014",
+  "preco": "R$ 33.900,00",
+  "imagens": [
+    "fotos carros/gol-g4-giv/gol-g4-giv.png",
+    "fotos carros/gol-g4-giv/gol-g4-giv-2.png",
+    "fotos carros/gol-g4-giv/gol-g4-giv-3.png",
+    "fotos carros/gol-g4-giv/gol-g4-giv-4.png",
+    "fotos carros/gol-g4-giv/gol-g4-giv-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+VOLKSWAGEN+GOL+GVI+G4+2014",
+  "cambio": "Manual",
+  "motor": "1.0 FLEX",
+  "cor": "Branca",
+  "quilometragem": "67.000 km",
+  "bancos": "de Tecido",
+  "pneus": "Novos",
+  "manual_proprietario": "",
+  "chave": "Reserva",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "",
+  "extras": "Completo de tudo"
+},
+{
+  "tipo": "carro",
+  "nome": "TOYOTA SW4 SRV 2014",
+  "ano": "2014/2015",
+  "preco": "R$ 144.900,00",
+  "imagens": [
+    "fotos carros/sw4-2014-srv/sw4-2014-srv.png",
+    "fotos carros/sw4-2014-srv/sw4-2014-srv-2.png",
+    "fotos carros/sw4-2014-srv/sw4-2014-srv-3.png",
+    "fotos carros/sw4-2014-srv/sw4-2014-srv-4.png",
+    "fotos carros/sw4-2014-srv/sw4-2014-srv-5.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+SW4+SRV+2014",
+  "cambio": "Automático",
+  "motor": "3.0 DIESEL",
+  "cor": "Branca",
+  "quilometragem": "155.000 km",
+  "bancos": "de Couro",
+  "pneus": "",
+  "manual_proprietario": "",
+  "chave": "Reserva",
+  "volante": "",
+  "revisao_geral": "",
+  "lugares": "7",
+  "extras": ""
+},
+
+    
+   
+    {
+      "tipo": "carro",
+      "nome": "Chevrolet Montana Premier",
+      "ano": "2024/2024",
+      "preco": "R$ 120.900,00",
+      "imagens": [
+        "fotos carros/montana/montana.png",
+        "fotos carros/montana/montana2.png",
+        "fotos carros/montana/montana3.png",
+        "fotos carros/montana/montana4.png",
+        "fotos carros/montana/montana5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+Chevrolet+Montana+Premier+2024",
+      "cambio": "Manual",
+      "motor": "1.2 TB Flex",
+      "cor": "Preta",
+      "quilometragem": "61.000 km",
+      "bancos": "de Tecido",
+      "pneus": "",
+      "manual_proprietario": "",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": ""
+    },
+    {
+      "tipo": "carro",
+      "nome": "Volkswagen T-Cross Highline",
+      "ano": "2020/2020",
+      "preco": "R$ 119.900,00",
+      "imagens": [
+        "fotos carros/t-cros/t-cross.png",
+        "fotos carros/t-cros/t-cross2.png",
+        "fotos carros/t-cros/t-cross3.png",
+        "fotos carros/t-cros/t-cross4.png",
+        "fotos carros/t-cros/t-cross5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+Volkswagen+T-Cross+Highline+2020",
+      "cambio": "Automático",
+      "motor": "1.4 Turbo Flex",
+      "cor": "Branca",
+      "quilometragem": "65.000 km",
+      "bancos": "",
+      "pneus": "Novos",
+      "manual_proprietario": "",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": "Com teto panorâmico"
+    },
+    {
+      "tipo": "carro",
+      "nome": "Fiat Toro Freedom 4x4 AT",
+      "ano": "2018/2019",
+      "preco": "R$ 100.000,00",
+      "imagens": [
+        "fotos carros/toro/toro.png",
+        "fotos carros/toro/toro2.png",
+        "fotos carros/toro/toro3.png",
+        "fotos carros/toro/toro4.png",
+        "fotos carros/toro/toro5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+Fiat+Toro+Freedom+2019",
+      "cambio": "Automático",
+      "motor": "2.0 Diesel",
+      "cor": "Vermelha",
+      "quilometragem": "105.000 km",
+      "bancos": "de Tecido",
+      "pneus": "Novos",
+      "manual_proprietario": "",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": "Som original, Display multimídia original"
+    },
+    
+    {
+      "tipo": "carro",
+      "nome": "Fiat Strada Working CD",
+      "ano": "2019/2020",
+      "preco": "R$ 79.900,00",
+      "imagens": [
+        "fotos carros/strada/strada.png",
+        "fotos carros/strada/strada2.png",
+        "fotos carros/strada/strada3.png",
+        "fotos carros/strada/strada4.png",
+        "fotos carros/strada/strada5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+Fiat+Strada+Working+2020",
+      "cambio": "Manual",
+      "motor": "1.4 Flex",
+      "cor": "Branca",
+      "quilometragem": "77.000 km",
+      "bancos": "de Tecido",
+      "pneus": "",
+      "manual_proprietario": "",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": "Ar & Direção, Som ambiente, 3 portas"
+    },
+    
+    
+    
+    
+    {
+      "tipo": "carro",
+      "nome": "Fiat Mobi Trekking",
+      "ano": "2023/2023",
+      "preco": "R$ 64.900,00",
+      "imagens": [
+        "fotos carros/mobi-trek/mobi-trek.png",
+        "fotos carros/mobi-trek/mobi-trek2.png",
+        "fotos carros/mobi-trek/mobi-trek3.png",
+        "fotos carros/mobi-trek/mobi-trek4.png",
+        "fotos carros/mobi-trek/mobi-trek5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+Fiat+Mobi+Trekking+2023",
+      "cambio": "Manual",
+      "motor": "1.0 Fire Flex",
+      "cor": "Vermelha",
+      "quilometragem": "54.000 km",
+      "bancos": "de Tecido",
+      "pneus": "",
+      "manual_proprietario": "Sim",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": ""
+    },
+    {
+      "tipo": "carro",
+      "nome": "Chevrolet Prisma Plus Joy",
+      "ano": "2019/2019",
+      "preco": "R$ 60.900,00",
+      "imagens": [
+        "fotos carros/prisma-joy/prisma-joy.png",
+        "fotos carros/prisma-joy/prisma-joy2.png",
+        "fotos carros/prisma-joy/prisma-joy3.png",
+        "fotos carros/prisma-joy/prisma-joy4.png",
+        "fotos carros/prisma-joy/prisma-joy5.png"
+      ],
+      "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+Chevrolet+Prisma+Plus+Joy+2019",
+      "cambio": "Manual",
+      "motor": "1.0 Flex",
+      "cor": "Branca",
+      "quilometragem": "139.000 km",
+      "bancos": "de Tecido",
+      "pneus": "",
+      "manual_proprietario": "",
+      "chave": "",
+      "volante": "",
+      "revisao_geral": "",
+      "lugares": "",
+      "extras": "Pronto para transferir, Direção elétrica, Sem passagem de leilão"
+    },
+    
+    
+    
+    
+    
+   
+   
+  
+  {
+    "tipo": "carro",
+    "nome": "TOYOTA SW4 SRX 2021",
+    "ano": "2021/2021",
+    "preco": "R$ 284.900,00",
+    "imagens": [
+      "fotos carros/sw4-2021-srx/sw4-2021-srx.png",
+      "fotos carros/sw4-2021-srx/sw4-2021-srx2.png",
+      "fotos carros/sw4-2021-srx/sw4-2021-srx3.png",
+      "fotos carros/sw4-2021-srx/sw4-2021-srx4.png",
+      "fotos carros/sw4-2021-srx/sw4-2021-srx5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+TOYOTA+SW4+SRX+2021",
+    "cambio": "Automático",
+    "motor": "2.8 DIESEL",
+    "cor": "Cinza",
+    "quilometragem": "142.000 km",
+    "bancos": "de Couro",
+    "pneus": "Novos",
+    "manual_proprietario": "Sim",
+    "chave": "Presencial",
+    "volante": "Multifuncional",
+    "revisao_geral": "Sim",
+    "lugares": "7",
+    "extras": ""
+  },
+  
+  {
+    "tipo": "carro",
+    "nome": "VOLKSWAGEN GOL GIV",
+    "ano": "2009/2010",
+    "preco": "R$ 26.900,00",
+    "imagens": [
+      "fotos carros/gol-2010-giv/gol-2010-giv.png",
+      "fotos carros/gol-2010-giv/gol-2010-giv2.png",
+      "fotos carros/gol-2010-giv/gol-2010-giv3.png",
+      "fotos carros/gol-2010-giv/gol-2010-giv4.png",
+      "fotos carros/gol-2010-giv/gol-2010-giv5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+VOLKSWAGEN+GOL+GIV+2010",
+    "cambio": "Manual",
+    "motor": "1.0 FLEX",
+    "cor": "Preta",
+    "quilometragem": "",
+    "bancos": "de Capa de Couro",
+    "pneus": "",
+    "manual_proprietario": "",
+    "chave": "",
+    "volante": "",
+    "revisao_geral": "",
+    "lugares": "",
+    "extras": "Ar condicionado"
+  },
+  {
+    "tipo": "carro",
+    "nome": "STRADA FREEDOM CD",
+    "ano": "2019/2020",
+    "preco": "R$ 79.900,00",
+    "imagens": [
+        "fotos carros/saveiro-2020-freedom/saveiro-2020-freedom.png",
+        "fotos carros/saveiro-2020-freedom/saveiro-2020-freedom2.png",
+        "fotos carros/saveiro-2020-freedom/saveiro-2020-freedom3.png",
+        "fotos carros/saveiro-2020-freedom/saveiro-2020-freedom4.png",
+        "fotos carros/saveiro-2020-freedom/saveiro-2020-freedom5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+FIAT+STRADA+FREEDOM+CD+2020",
+    "cambio": "Manual",
+    "motor": "1.4 FLEX",
+    "cor": "Vermelha",
+    "quilometragem": "100.000 km",
+    "bancos": "de Tecido",
+    "pneus": "",
+    "manual_proprietario": "",
+    "chave": "",
+    "volante": "",
+    "revisao_geral": "",
+    "lugares": "",
+    "extras": "Ar condicionado, Som ambiente"
+  },
+  
+  
+  {
+    "tipo": "carro",
+    "nome": "VOLKSWAGEN UP MOVE MB TSI",
+    "ano": "2016/2016",
+    "preco": "R$ 52.900,00",
+    "imagens": [
+      "fotos carros/up-2016-move/up-2016-move.png",
+      "fotos carros/up-2016-move/up-2016-move2.png",
+      "fotos carros/up-2016-move/up-2016-move3.png",
+      "fotos carros/up-2016-move/up-2016-move4.png",
+      "fotos carros/up-2016-move/up-2016-move5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+VOLKSWAGEN+UP+MOVE+MB+TSI+2016",
+    "cambio": "Manual",
+    "motor": "1.0 TSI TURBO FLEX",
+    "cor": "Azul",
+    "quilometragem": "67.000 km",
+    "bancos": "de Tecido",
+    "pneus": "",
+    "manual_proprietario": "",
+    "chave": "",
+    "volante": "",
+    "revisao_geral": "",
+    "lugares": "",
+    "extras": "Ar condicionado, Som ambiente, Econômico, moderno e potente"
+  },
+  
+  
+  
+  {
+    "tipo": "carro",
+    "nome": "FIAT PALIO ATTRACTIVE",
+    "ano": "2012/2013",
+    "preco": "R$ 42.900,00",
+    "imagens": [
+      "fotos carros/palio-atrac/palio-atrac.png",
+      "fotos carros/palio-atrac/palio-atrac2.png",
+      "fotos carros/palio-atrac/palio-atrac3.png",
+      "fotos carros/palio-atrac/palio-atrac4.png",
+      "fotos carros/palio-atrac/palio-atrac5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+FIAT+PALIO+ATTRACTIVE+2013",
+    "cambio": "Manual",
+    "motor": "1.4 FLEX",
+    "cor": "Prata",
+    "quilometragem": "92.000 km",
+    "bancos": "de Tecido",
+    "pneus": "Novos",
+    "manual_proprietario": "",
+    "chave": "",
+    "volante": "",
+    "revisao_geral": "",
+    "lugares": "",
+    "extras": "Completo de tudo, Sem passagem de leilão"
+  },
+  
+  {
+    "tipo": "carro",
+    "nome": "FIAT STRADA FREEDOM CD",
+    "ano": "2021/2021",
+    "preco": "R$ 103.000,00",
+    "imagens": [
+      "fotos carros/strada-21-freedom/strada-21-freedom.png",
+      "fotos carros/strada-21-freedom/strada-21-freedom2.png",
+      "fotos carros/strada-21-freedom/strada-21-freedom3.png",
+      "fotos carros/strada-21-freedom/strada-21-freedom4.png",
+      "fotos carros/strada-21-freedom/strada-21-freedom5.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+o+FIAT+STRADA+FREEDOM+CD+2021",
+    "cambio": "Manual",
+    "motor": "1.3 FLEX",
+    "cor": "Vermelha",
+    "quilometragem": "76.000 km",
+    "bancos": "de Tecido",
+    "pneus": "Novos",
+    "manual_proprietario": "Sim",
+    "chave": "Canivete",
+    "volante": "",
+    "revisao_geral": "",
+    "lugares": "",
+    "extras": "Luz de LED"
+  },
+{
+"tipo": "moto",
+  "nome": "HONDA/CG 125 TITAN",
+  "ano": "1998/1999",
+  "preco": "R$ 6.000,00",
+  "cambio": "manual",
+  "motor": "125 cc",
+  "cor": "VERMELHA",
+  "imagens": [
+    "fotos motos/cg-125-titan-99/cg-125-titan-99.png",
+    "fotos motos/cg-125-titan-99/cg-125-titan-99-2.png",
+    "fotos motos/cg-125-titan-99/cg-125-titan-99-3.png",
+    "fotos motos/cg-125-titan-99/cg-125-titan-99-4.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+125+TITAN+1999"
+},
+{
+  "tipo": "moto",
+  "nome": "HONDA/XLR 125 ES",
+  "ano": "2002/2002",
+  "preco": "R$ 8.000,00",
+  "cambio": "manual",
+  "motor": "125 cc",
+  "cor": "AZUL",
+  "imagens": [
+    "fotos motos/xrl-2002/xrl-2002.png",
+    "fotos motos/xrl-2002/xrl-2002-2.png",
+    "fotos motos/xrl-2002/xrl-2002-3.png",
+    "fotos motos/xrl-2002/xrl-2002-4.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/XLR+125+ES+2002"
+},
+{
+  "tipo": "moto",
+  "nome": "HONDA/CB 250F TWISTER ABS",
+  "ano": "2019/2019",
+  "preco": "R$ 19.000,00",
+  "cambio": "manual",
+  "motor": "250 cc",
+  "cor": "BRANCO",
+  "imagens": [
+    "fotos motos/cb-250F-19/cb-250F-19.png",
+    "fotos motos/cb-250F-19/cb-250F-19-2.png",
+    "fotos motos/cb-250F-19/cb-250F-19-3.png",
+    "fotos motos/cb-250F-19/cb-250F-19-4.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CB+250F+TWISTER+ABS+2019"
+},
+{
+  "tipo": "moto",
+  "nome": "HONDA/CG 160 FAN",
+  "ano": "2025/2025",
+  "preco": "R$ 24.000,00",
+  "cambio": "manual",
+  "motor": "160 cc",
+  "cor": "AZUL",
+  "imagens": [
+    "fotos motos/cg-160-fan/cg-160-fan.png",
+    "fotos motos/cg-160-fan/cg-160-fan-2.png",
+    "fotos motos/cg-160-fan/cg-160-fan-3.png",
+    "fotos motos/cg-160-fan/cg-160-fan-4.png"
+  ],
+  "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+160+FAN+2025"
+},
+ {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 2019",
+    "ano": "2019/2019",
+    "preco": "R$ 17.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCO PÉROLA",
+    "imagens": [
+      "fotos motos/biz-125-2019/biz-125-2019.png",
+      "fotos motos/biz-125-2019/biz-125-2019-2.png",
+      "fotos motos/biz-125-2019/biz-125-2019-3.png",
+      "fotos motos/biz-125-2019/biz-125-2019-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 160 TITAN",
+    "ano": "2024/2024",
+    "preco": "R$ 23.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/cg-160-titan/cg-160-titan.png",
+      "fotos motos/cg-160-titan/cg-160-titan-2.png",
+      "fotos motos/cg-160-titan/cg-160-titan-3.png",
+      "fotos motos/cg-160-titan/cg-160-titan-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+CG+160+TITAN"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS ABS",
+    "ano": "2025/2026",
+    "preco": "R$ 30.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "AZUL",
+    "imagens": [
+      "fotos motos/nxr-160-bros-2026/nxr-160-bros-2026.png",
+      "fotos motos/nxr-160-bros-2026/nxr-160-bros-2026-2.png",
+      "fotos motos/nxr-160-bros-2026/nxr-160-bros-2026-3.png",
+      "fotos motos/nxr-160-bros-2026/nxr-160-bros-2026-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+NXR+160+BROS+ABS"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 EX 2014",
+    "ano": "2013/2014",
+    "preco": "R$ 13.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCO",
+    "imagens": [
+      "fotos motos/biz-125-ex-2014/biz-125-ex-2014.png",
+      "fotos motos/biz-125-ex-2014/biz-125-ex-2014-2.png",
+      "fotos motos/biz-125-ex-2014/biz-125-ex-2014-3.png",
+      "fotos motos/biz-125-ex-2014/biz-125-ex-2014-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125+EX"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/POP 110i 2022",
+    "ano": "2022/2022",
+    "preco": "R$ 12.000,00",
+    "cambio": "manual",
+    "motor": "110 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/pop-2022-110i/pop-2022-110i.png",
+      "fotos motos/pop-2022-110i/pop-2022-110i-2.png",
+      "fotos motos/pop-2022-110i/pop-2022-110i-3.png",
+      "fotos motos/pop-2022-110i/pop-2022-110i-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+POP+110i"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 ES 2025",
+    "ano": "2025/2025",
+    "preco": "R$ 19.500,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCA",
+    "imagens": [
+      "fotos motos/biz-125-2025-es/biz-125-2025-es.png",
+      "fotos motos/biz-125-2025-es/biz-125-2025-es-2.png",
+      "fotos motos/biz-125-2025-es/biz-125-2025-es-3.png",
+      "fotos motos/biz-125-2025-es/biz-125-2025-es-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125+ES"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 EX 2016",
+    "ano": "2016/2016",
+    "preco": "R$ 13.500,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCA",
+    "imagens": [
+      "fotos motos/biz-125-2016-ex/biz-125-2016-ex.png",
+      "fotos motos/biz-125-2016-ex/biz-125-2016-ex-2.png",
+      "fotos motos/biz-125-2016-ex/biz-125-2016-ex-3.png",
+      "fotos motos/biz-125-2016-ex/biz-125-2016-ex-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125+EX"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS ESDD 2023",
+    "ano": "2022/2023",
+    "preco": "R$ 22.500,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/nxr-160-2023/nxr-160-2023-bros.png",
+      "fotos motos/nxr-160-2023/nxr-160-2023-bros-2.png",
+      "fotos motos/nxr-160-2023/nxr-160-2023-bros-3.png",
+      "fotos motos/nxr-160-2023/nxr-160-2023-bros-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+NXR+160+BROS+ESSD"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 2018",
+    "ano": "2018/2018",
+    "preco": "R$ 15.500,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/biz-125-2018/biz-125-2018.png",
+      "fotos motos/biz-125-2018/biz-125-2018-2.png",
+      "fotos motos/biz-125-2018/biz-125-2018-3.png",
+      "fotos motos/biz-125-2018/biz-125-2018-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 2024",
+    "ano": "2024/2024",
+    "preco": "R$ 20.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCA PÉROLA",
+    "imagens": [
+      "fotos motos/biz-125-2024/biz-125-2024.png",
+      "fotos motos/biz-125-2024/biz-125-2024-2.png",
+      "fotos motos/biz-125-2024/biz-125-2024-3.png",
+      "fotos motos/biz-125-2024/biz-125-2024-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS ABS",
+    "ano": "2025/2025",
+    "preco": "R$ 29.999,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/nxr-160-2025-bros/nxr-160-2025-bros.png",
+      "fotos motos/nxr-160-2025-bros/nxr-160-2025-bros-2.png",
+      "fotos motos/nxr-160-2025-bros/nxr-160-2025-bros-3.png",
+      "fotos motos/nxr-160-2025-bros/nxr-160-2025-bros-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+NXR+160+BROS+ABS"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 EX ES",
+    "ano": "2025/2025",
+    "preco": "R$ 22.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "AZUL",
+    "imagens": [
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-2.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-3.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125+EX+ES"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS ESDD 2022",
+    "ano": "2022/2022",
+    "preco": "R$ 22.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/nxr-160-2022-bros-esdd/nxr-160-2022-bros-esdd.png",
+      "fotos motos/nxr-160-2022-bros-esdd/nxr-160-2022-bros-esdd-2.png",
+      "fotos motos/nxr-160-2022-bros-esdd/nxr-160-2022-bros-esdd-3.png",
+      "fotos motos/nxr-160-2022-bros-esdd/nxr-160-2022-bros-esdd-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+NXR+160+BROS+ESDD"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/POP 110i ES 2025",
+    "ano": "2025/2025",
+    "preco": "R$ 16.000,00",
+    "cambio": "manual",
+    "motor": "110i cc",
+    "cor": "VERMELHA, BRANCA",
+    "imagens": [
+      "fotos motos/pop-2025-110i-es-branca/pop-2025-110i-es-branca.png",
+      "fotos motos/pop-2025-110i-es-branca/pop-2025-110i-es-branca-2.png",
+      "fotos motos/pop-2025-110i-es-branca/pop-2025-110i-es-branca-3.png",
+      "fotos motos/pop-2025-110i-es-branca/pop-2025-110i-es-branca-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+POP+110i+ES"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS CBS",
+    "ano": "2025/2025",
+    "preco": "R$ 28.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/nxr-160-2025-bros-cbs/nxr-160-2025-bros-cbs.png",
+      "fotos motos/nxr-160-2025-bros-cbs/nxr-160-2025-bros-cbs-2.png",
+      "fotos motos/nxr-160-2025-bros-cbs/nxr-160-2025-bros-cbs-3.png",
+      "fotos motos/nxr-160-2025-bros-cbs/nxr-160-2025-bros-cbs-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+NXR+160+BROS+CBS"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/POP 110i 2024",
+    "ano": "2023/2024",
+    "preco": "R$ 14.000,00",
+    "cambio": "manual",
+    "motor": "110i cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/pop-2024-110i/pop-2024-110i.png",
+      "fotos motos/pop-2024-110i/pop-2024-110i-2.png",
+      "fotos motos/pop-2024-110i/pop-2024-110i-3.png",
+      "fotos motos/pop-2024-110i/pop-2024-110i-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+POP+110i"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 160 START",
+    "ano": "2025/2025",
+    "preco": "R$ 22.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/cg-160-start/cg-160-start.png",
+      "fotos motos/cg-160-start/cg-160-start-2.png",
+      "fotos motos/cg-160-start/cg-160-start-3.png",
+      "fotos motos/cg-160-start/cg-160-start-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+CG+160+START"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 EX 2025",
+    "ano": "2024/2025",
+    "preco": "R$ 22.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "BRANCO, VERMELHA",
+    "imagens": [
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-2.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-3.png",
+      "fotos motos/biz-125-2025-ex/biz-125-2025-ex-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+BIZ+125+EX"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/POP 110i ES 2024",
+    "ano": "2024/2024",
+    "preco": "R$ 14.000,00",
+    "cambio": "manual",
+    "motor": "110i cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/pop-2024-110i-es/pop-2024-110i-es.png",
+      "fotos motos/pop-2024-110i-es/pop-2024-110i-es-2.png",
+      "fotos motos/pop-2024-110i-es/pop-2024-110i-es-3.png",
+      "fotos motos/pop-2024-110i-es/pop-2024-110i-es-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+POP+110i+ES"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 150 FAN ESI 2012",
+    "ano": "2012/2012",
+    "preco": "R$ 11.600,00",
+    "cambio": "manual",
+    "motor": "150 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/cg-150-2012-esi/cg-150-2012-esi.png",
+      "fotos motos/cg-150-2012-esi/cg-150-2012-esi2.png",
+      "fotos motos/cg-150-2012-esi/cg-150-2012-esi3.png",
+      "fotos motos/cg-150-2012-esi/cg-150-2012-esi4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+150+FAN+ESI+2012"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 150 FAN ESI 2013",
+    "ano": "2013/2013",
+    "preco": "R$ 13.000,00",
+    "cambio": "manual",
+    "motor": "150 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/cg-150-2013-esi/cg-150-2013-esi.png",
+      "fotos motos/cg-150-2013-esi/cg-150-2013-esi2.png",
+      "fotos motos/cg-150-2013-esi/cg-150-2013-esi3.png",
+      "fotos motos/cg-150-2013-esi/cg-150-2013-esi4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+150+FAN+ESI+2013"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 2017",
+    "ano": "2017/2017",
+    "preco": "R$ 14.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/biz-125-2017/biz-125-2017.png",
+      "fotos motos/biz-125-2017/biz-125-2017-2.png",
+      "fotos motos/biz-125-2017/biz-125-2017-3.png",
+      "fotos motos/biz-125-2017/biz-125-2017-4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/BIZ+125+2017"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/BIZ 125 ES  2025",
+    "ano": "2025/2025",
+    "preco": "R$ 19.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/biz-25-es/biz-25-es.png",
+      "fotos motos/biz-25-es/biz-25-es2.png",
+      "fotos motos/biz-25-es/biz-25-es3.png",
+      "fotos motos/biz-25-es/biz-25-es4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/BIZ+125+ES+2025"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 125 FAN",
+    "ano": "2007/2007",
+    "preco": "R$ 8.000,00",
+    "cambio": "manual",
+    "motor": "125 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/cg-125-2007-fan/cg-125-2007-fan.png",
+      "fotos motos/cg-125-2007-fan/cg-125-2007-fan2.png",
+      "fotos motos/cg-125-2007-fan/cg-125-2007-fan3.png",
+      "fotos motos/cg-125-2007-fan/cg-125-2007-fan4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+125+FAN+2007"
+  },
+  {
+    "tipo": "moto",
+    "nome": "HONDA/CG 150 TITAN-ESD MIX",
+    "ano": "2009/2009",
+    "preco": "R$ 11.000,00",
+    "cambio": "manual",
+    "motor": "150 cc",
+    "cor": "VERMELHA",
+    "imagens": [
+      "fotos motos/cg-150-titan/cg-150-titan.png",
+      "fotos motos/cg-150-titan/cg-150-titan2.png",
+      "fotos motos/cg-150-titan/cg-150-titan3.png",
+      "fotos motos/cg-150-titan/cg-150-titan4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/CG+150+TITAN-ESD+MIX+2009"
+  },
+ 
+  {
+    "tipo": "moto",
+    "nome": "HONDA/NXR 160 BROS CBS",
+    "ano": "2025/2025",
+    "preco": "R$ 28.000,00",
+    "cambio": "manual",
+    "motor": "160 cc",
+    "cor": "PRETA",
+    "imagens": [
+      "fotos motos/bros-160-25-nxr/bros-160-25-nxr.png",
+      "fotos motos/bros-160-25-nxr/bros-160-25-nxr2.png",
+      "fotos motos/bros-160-25-nxr/bros-160-25-nxr3.png",
+      "fotos motos/bros-160-25-nxr/bros-160-25-nxr4.png"
+    ],
+    "link": "https://wa.me/558896974681?text=Quero+saber+mais+sobre+a+HONDA/NXR+160+BROS+CBS+2025"
+  }
+
+  
+  ]
+}
